@@ -1,0 +1,428 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-19T02:20:00Z",
+  "title": "Design System: The Sea Otter — A Natural History, Reviewed",
+  "extensions": {
+    "colorMeta": {
+      "kelp-ink": {
+        "role": "neutral",
+        "displayName": "Kelp Ink",
+        "canonical": "#0b1f24",
+        "tonalRamp": [
+          "#061316",
+          "#0b1f24",
+          "#10292f",
+          "#17363d",
+          "#28474e",
+          "#415f66",
+          "#668188",
+          "#9fb3b7"
+        ]
+      },
+      "salt-paper": {
+        "role": "neutral",
+        "displayName": "Salt-Mist Paper",
+        "canonical": "#eff1e9",
+        "tonalRamp": [
+          "#2b3430",
+          "#4a5650",
+          "#6e7a72",
+          "#96a198",
+          "#bcc4b9",
+          "#d6dbd1",
+          "#e7eae0",
+          "#eff1e9"
+        ]
+      },
+      "kelp-green": {
+        "role": "primary",
+        "displayName": "Kelp Green",
+        "canonical": "#1e5a4c",
+        "tonalRamp": [
+          "#0a1d19",
+          "#133f36",
+          "#1e5a4c",
+          "#2f7766",
+          "#4f9482",
+          "#84b3a5",
+          "#b7d2c9",
+          "#dfeae6"
+        ]
+      },
+      "urchin-violet": {
+        "role": "primary",
+        "displayName": "Urchin Violet",
+        "canonical": "#59387f",
+        "tonalRamp": [
+          "#1d1229",
+          "#35204d",
+          "#59387f",
+          "#7a58a0",
+          "#9a7cbb",
+          "#bca4d3",
+          "#d9c9e8",
+          "#f0e8f7"
+        ]
+      },
+      "sea-star-ochre": {
+        "role": "secondary",
+        "displayName": "Sea-Star Ochre",
+        "canonical": "#8a5a12",
+        "tonalRamp": [
+          "#2b1b06",
+          "#55370c",
+          "#8a5a12",
+          "#b37e2f",
+          "#d9a55a",
+          "#e8c48e",
+          "#f3dec1",
+          "#faf1e4"
+        ]
+      },
+      "cold-slate": {
+        "role": "secondary",
+        "displayName": "Cold Slate",
+        "canonical": "#3f5b66",
+        "tonalRamp": [
+          "#142126",
+          "#263b43",
+          "#3f5b66",
+          "#5a7a86",
+          "#7f9da8",
+          "#acc1c8",
+          "#d2dfe3",
+          "#eef3f4"
+        ]
+      },
+      "kelp-soft": {
+        "role": "primary",
+        "displayName": "Kelp Soft",
+        "canonical": "#9fc2b5",
+        "tonalRamp": [
+          "#1c2b27",
+          "#2f4a43",
+          "#4f7167",
+          "#71988b",
+          "#9fc2b5",
+          "#bdd6cc",
+          "#d9e8e2",
+          "#f0f6f3"
+        ]
+      },
+      "ink-text": {
+        "role": "neutral",
+        "displayName": "Ink Text",
+        "canonical": "#15282d",
+        "tonalRamp": [
+          "#091215",
+          "#15282d",
+          "#263f45",
+          "#3d585f",
+          "#5d7074",
+          "#879b9e",
+          "#b9c7c7",
+          "#e4eae8"
+        ]
+      },
+      "cover-gold": {
+        "role": "secondary",
+        "displayName": "Cover Gold",
+        "canonical": "#e8cf9f",
+        "tonalRamp": [
+          "#2c2010",
+          "#5c4420",
+          "#8f6d35",
+          "#c0a060",
+          "#e8cf9f",
+          "#f0dcb8",
+          "#f7ebd5",
+          "#fcf6ea"
+        ]
+      },
+      "mist-dek": {
+        "role": "neutral",
+        "displayName": "Mist Dek",
+        "canonical": "#cddfd2",
+        "tonalRamp": [
+          "#1a2420",
+          "#31423b",
+          "#4e625a",
+          "#758c83",
+          "#9fb6ab",
+          "#cddfd2",
+          "#e3ede8",
+          "#f3f8f5"
+        ]
+      },
+      "mist-body": {
+        "role": "neutral",
+        "displayName": "Mist Body",
+        "canonical": "#c9dad3",
+        "tonalRamp": [
+          "#19231f",
+          "#2f403a",
+          "#4a5f57",
+          "#6c857c",
+          "#97aea4",
+          "#c9dad3",
+          "#e0eae5",
+          "#f2f7f4"
+        ]
+      },
+      "mist-foot": {
+        "role": "neutral",
+        "displayName": "Mist Foot",
+        "canonical": "#a8c3b9",
+        "tonalRamp": [
+          "#14201c",
+          "#293b35",
+          "#425a52",
+          "#5f7b71",
+          "#86a196",
+          "#a8c3b9",
+          "#c9dcd3",
+          "#e8f0ec"
+        ]
+      },
+      "kelp-mist": {
+        "role": "neutral",
+        "displayName": "Kelp Mist",
+        "canonical": "#b6cfc6",
+        "tonalRamp": [
+          "#16221f",
+          "#2b3d38",
+          "#475f58",
+          "#668178",
+          "#8ea79d",
+          "#b6cfc6",
+          "#d3e2dc",
+          "#edf3f1"
+        ]
+      },
+      "kelp-dim": {
+        "role": "neutral",
+        "displayName": "Kelp Dim",
+        "canonical": "#8fada4",
+        "tonalRamp": [
+          "#111b18",
+          "#23332e",
+          "#3a4f47",
+          "#556f65",
+          "#718f84",
+          "#8fada4",
+          "#b4c9c1",
+          "#dbe7e2"
+        ]
+      },
+      "dialog-mist": {
+        "role": "neutral",
+        "displayName": "Dialog Mist",
+        "canonical": "#a9c1b8",
+        "tonalRamp": [
+          "#14201c",
+          "#293b35",
+          "#425a52",
+          "#5f7b71",
+          "#86a196",
+          "#a9c1b8",
+          "#cadcd4",
+          "#e9f1ed"
+        ]
+      },
+      "hud-key": {
+        "role": "neutral",
+        "displayName": "HUD Key",
+        "canonical": "#9cb6ac",
+        "tonalRamp": [
+          "#131d1a",
+          "#263631",
+          "#3f544c",
+          "#597067",
+          "#7b948a",
+          "#9cb6ac",
+          "#bfd1c9",
+          "#e2ebe7"
+        ]
+      },
+      "hud-label": {
+        "role": "neutral",
+        "displayName": "HUD Label",
+        "canonical": "#dbe5de",
+        "tonalRamp": [
+          "#1d2522",
+          "#37423e",
+          "#53605b",
+          "#72807a",
+          "#9ba9a3",
+          "#dbe5de",
+          "#e9efeb",
+          "#f6f9f7"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Bodoni Moda",
+        "purpose": "Cover and chapter titles, page headings, pull-quotes, folios, ledger numerals."
+      },
+      "book-body": {
+        "displayName": "Literata",
+        "purpose": "Essay prose, lead paragraphs, standfirsts, cover dek, colophon."
+      },
+      "label": {
+        "displayName": "Hanken Grotesk",
+        "purpose": "Running heads, stamps, captions, fact-check notes, sources, TOC descriptions, HUD and controls."
+      }
+    },
+    "shadows": [
+      {
+        "name": "book-rest",
+        "value": "0 1px 0 rgba(255, 255, 255, 0.08), 0 18px 34px -12px rgba(0, 0, 0, 0.55), 0 48px 90px -30px rgba(0, 0, 0, 0.6)",
+        "purpose": "Active spread resting on the dark stage on desktop."
+      },
+      {
+        "name": "book-flow",
+        "value": "0 12px 30px -14px rgba(0, 0, 0, 0.55)",
+        "purpose": "Spreads stacked in scroll view and single-leaf tablet layout."
+      },
+      {
+        "name": "dialog",
+        "value": "0 30px 80px -20px rgba(0, 0, 0, 0.8)",
+        "purpose": "Jump-to dialog only."
+      },
+      {
+        "name": "turn-leaf",
+        "value": "0 14px 40px -8px rgba(0, 0, 0, 0.55)",
+        "purpose": "The single animated paper leaf during forward page turns."
+      }
+    ],
+    "motion": [
+      {
+        "name": "turn-sheet",
+        "value": "sweepSheet 0.62s cubic-bezier(0.3, 0.1, 0.2, 1)",
+        "purpose": "Blank leaf sweeping across the gutter on desktop forward turns."
+      },
+      {
+        "name": "spread-settle",
+        "value": "0.52s cubic-bezier(0.2, 0.72, 0.2, 1)",
+        "purpose": "24px slide/fade as each desktop spread becomes active."
+      },
+      {
+        "name": "spread-settle-mobile",
+        "value": "0.34s cubic-bezier(0.2, 0.72, 0.2, 1)",
+        "purpose": "Shorter lateral settle on phone/tablet leaves."
+      },
+      {
+        "name": "state-fade",
+        "value": "0.16s ease",
+        "purpose": "Button hover backgrounds, colours, border-colour changes."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet-and-below",
+        "value": "960px"
+      },
+      {
+        "name": "small-phone",
+        "value": "380px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Tool Button",
+      "kind": "button",
+      "refersTo": "tool-button",
+      "description": "Top-bar icon + uppercase label control sitting on dark ink chrome.",
+      "html": "<button type=\"button\" class=\"ds-tool\"><svg viewBox=\"0 0 24 24\" width=\"15\" height=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"M4 6h16M4 12h16M4 18h10\"/></svg><span>Contents</span></button>",
+      "css": ".ds-tool { display: inline-flex; align-items: center; gap: 7px; background: transparent; border: 1px solid transparent; color: #dfe7df; font-family: \"Hanken Grotesk\", \"Avenir Next\", \"Segoe UI\", system-ui, sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 0.13em; text-transform: uppercase; padding: 9px 12px; border-radius: 3px; cursor: pointer; transition: background 0.16s ease, border-color 0.16s ease; } .ds-tool:hover { background: rgba(239, 241, 233, 0.08); border-color: rgba(239, 241, 233, 0.16); } .ds-tool:focus-visible { outline: 2px solid #d9a55a; outline-offset: 3px; border-radius: 2px; }"
+    },
+    {
+      "name": "Verdict Stamp",
+      "kind": "chip",
+      "refersTo": "verdict-stamp-verified",
+      "description": "Outlined rubber-stamp label marking a fact-check verdict; four colour variants.",
+      "html": "<span class=\"ds-stamp\">Verified</span> <span class=\"ds-stamp ds-stamp--nuanced\">Nuanced</span> <span class=\"ds-stamp ds-stamp--corrected\">Corrected</span> <span class=\"ds-stamp ds-stamp--rebuilt\">Rebuilt</span>",
+      "css": ".ds-stamp { display: inline-flex; align-items: center; font-family: \"Hanken Grotesk\", \"Avenir Next\", \"Segoe UI\", system-ui, sans-serif; font-size: 10px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; line-height: 1; padding: 5px 6px; border: 1.5px solid currentColor; border-radius: 2px; color: #1e5a4c; background: rgba(30, 90, 76, 0.05); white-space: nowrap; } .ds-stamp--nuanced { color: #8a5a12; background: rgba(138, 90, 18, 0.06); } .ds-stamp--corrected { color: #59387f; background: rgba(89, 56, 127, 0.06); } .ds-stamp--rebuilt { color: #3f5b66; background: rgba(63, 91, 102, 0.07); }"
+    },
+    {
+      "name": "Fact-Check Note",
+      "kind": "custom",
+      "refersTo": "verdict-stamp-verified",
+      "description": "Reviewer's note ruled into the foot of the page: stamp + reference, one paragraph, source line. No card, no fill.",
+      "html": "<aside class=\"ds-review\"><div class=\"ds-review-head\"><span class=\"ds-stamp\">Verified</span><span class=\"ds-review-ref\">Fact sheet §4 · Tool use</span></div><p>Confirmed — otters really do hammer and pry with rocks and keep favoured ones in the armpit fold; the frequency varies with food availability.</p><span class=\"ds-review-src\">Sources: USGS tool-use data; Law et al. 2024, Science.</span></aside>",
+      "css": ".ds-review { padding-top: 12px; border-top: 1px solid rgba(21, 40, 45, 0.36); font-family: \"Hanken Grotesk\", \"Avenir Next\", \"Segoe UI\", system-ui, sans-serif; color: #2c4348; max-width: 420px; } .ds-review-head { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 7px; } .ds-review-ref { font-size: 10px; font-weight: 700; letter-spacing: 0.13em; text-transform: uppercase; color: #41565a; } .ds-review p { margin: 0; font-size: 12.5px; line-height: 1.44; color: #2c4348; } .ds-review-src { display: block; margin-top: 5px; font-size: 10.5px; color: #5d7074; letter-spacing: 0.01em; } .ds-stamp { display: inline-flex; align-items: center; font-size: 10px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; line-height: 1; padding: 5px 6px; border: 1.5px solid currentColor; border-radius: 2px; color: #1e5a4c; background: rgba(30, 90, 76, 0.05); white-space: nowrap; }"
+    },
+    {
+      "name": "Stage Arrow",
+      "kind": "button",
+      "refersTo": "nav-arrow",
+      "description": "Circular prev/next control in the outer stage margins; inverts to paper on hover.",
+      "html": "<button type=\"button\" class=\"ds-arrow\" aria-label=\"Next page\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 5l7 7-7 7\"/></svg></button>",
+      "css": ".ds-arrow { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; border: 1px solid rgba(239, 241, 233, 0.3); background: rgba(10, 28, 33, 0.55); color: #eff1e9; cursor: pointer; transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease; } .ds-arrow:hover { background: #eff1e9; color: #0b1f24; border-color: #eff1e9; } .ds-arrow:focus-visible { outline: 2px solid #d9a55a; outline-offset: 3px; } .ds-arrow:disabled { opacity: 0.28; cursor: default; }"
+    },
+    {
+      "name": "Jump-To Row",
+      "kind": "nav",
+      "refersTo": "tool-button",
+      "description": "A chapter row inside the dark jump-to dialog: Bodoni title, short description, ochre folio.",
+      "html": "<button type=\"button\" class=\"ds-jump\"><span class=\"ds-jump-title\">Four · The Keystone Question</span><span class=\"ds-jump-desc\">Kelp, urchins, Elkhorn Slough</span><span class=\"ds-jump-page\">13</span></button>",
+      "css": ".ds-jump { display: grid; grid-template-columns: 1fr auto; column-gap: 16px; width: 100%; text-align: left; padding: 11px 10px; background: transparent; border: 0; border-bottom: 1px solid rgba(239, 241, 233, 0.1); color: #eff1e9; cursor: pointer; } .ds-jump:hover { background: rgba(239, 241, 233, 0.07); } .ds-jump:focus-visible { outline: 2px solid #d9a55a; outline-offset: 3px; } .ds-jump-title { font-family: \"Bodoni Moda\", \"Bodoni 72\", Didot, Georgia, serif; font-size: 19px; font-weight: 500; line-height: 1.2; } .ds-jump-desc { grid-column: 1; font-family: \"Hanken Grotesk\", \"Avenir Next\", \"Segoe UI\", system-ui, sans-serif; font-size: 11.5px; color: #a9c1b8; line-height: 1.4; margin-top: 2px; } .ds-jump-page { grid-column: 2; grid-row: 1 / 3; align-self: center; font-family: \"Hanken Grotesk\", \"Avenir Next\", \"Segoe UI\", system-ui, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: #d9a55a; }"
+    },
+    {
+      "name": "Ledger Row",
+      "kind": "card",
+      "refersTo": "verdict-stamp-corrected",
+      "description": "Fact-check ledger entry from Appendix A: Bodoni numeral, topic, stamp, Claim and Finding lines.",
+      "html": "<div class=\"ds-ledger\"><span class=\"ds-ledger-num\" aria-hidden=\"true\">1</span><div><div class=\"ds-ledger-top\"><span class=\"ds-ledger-topic\">Species &amp; size</span><span class=\"ds-stamp ds-stamp--corrected\">Corrected</span></div><p class=\"ds-ledger-line\"><b>Claim</b>Largest member of the weasel family.</p><p class=\"ds-ledger-line\"><b>Finding</b>Heaviest, not longest: the giant otter reaches about 1.8 m, the sea otter about 1.5 m.</p></div></div>",
+      "css": ".ds-ledger { display: grid; grid-template-columns: 2.2em 1fr; column-gap: 10px; padding: 11px 0; border-top: 1px solid rgba(21, 40, 45, 0.16); border-bottom: 1px solid rgba(21, 40, 45, 0.16); font-family: \"Hanken Grotesk\", \"Avenir Next\", \"Segoe UI\", system-ui, sans-serif; color: #15282d; } .ds-ledger-num { font-family: \"Bodoni Moda\", \"Bodoni 72\", Didot, Georgia, serif; font-style: italic; font-size: 19px; color: #1e5a4c; line-height: 1; } .ds-ledger-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 5px; } .ds-ledger-topic { font-size: 11px; font-weight: 800; letter-spacing: 0.13em; text-transform: uppercase; } .ds-ledger-line { margin: 2px 0 0; font-size: 12px; line-height: 1.45; color: #41565a; } .ds-ledger-line b { display: inline-block; min-width: 4.4em; margin-right: 6px; font-size: 9.5px; letter-spacing: 0.12em; text-transform: uppercase; color: #15282d; } .ds-stamp { display: inline-flex; align-items: center; font-size: 10px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; line-height: 1; padding: 5px 6px; border: 1.5px solid currentColor; border-radius: 2px; white-space: nowrap; } .ds-stamp--corrected { color: #59387f; background: rgba(89, 56, 127, 0.06); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Reviewed Field Monograph",
+    "overview": "The book is presented as a physical object on a dark museum table: deep kelp-ink surroundings, a salt-mist paper spread with a visible gutter, and editorial typography you would find in a natural-history society's special publication. Everything on the paper behaves like print — running heads, folios, plates with captions, pull-quotes set off by rules. The review layer is part of the book's body, not a software overlay: each claim's verdict appears as a rubber-stamp label at the foot of the page, right beside the prose it checks.\n\nThe visual system has two materials. The table is ink-dark, quiet, and slightly watery (a flat top-lit tide gradient, no radial glows), carrying only tool chrome: a slim top bar, a lower reading-progress strip, circular page arrows, and a jump-to dialog. The paper is warm salt-mist, printed in dark ink-green with Bodoni Moda display serifs, Literata text, and Hanken Grotesk labels. Verdicts are colour-coded stamps — kelp green for Verified, sea-star ochre for Nuanced, urchin violet for Corrected, cold slate for Rebuilt — and nothing else on the paper uses those hues as fill.\n\nThe world is deliberately bookish, not app-like: no gradients in text, no glass cards, no emoji icon systems. Depth comes from paper edges, a gutter shadow, hairline rules, and one authored motion moment: a single blank leaf sweeping across the gutter when a desktop reader turns to the next spread.",
+    "keyCharacteristics": [
+      "Two-material split: dark kelp stage (chrome) vs. mist-paper pages (content).",
+      "Print-derived layout grammar: running heads, folios, plates, rules, stamps — rebuilt responsively.",
+      "Four semantic verdict colours, used only for stamps and their marks.",
+      "Typography does the decorating: three typefaces, hairline rules, almost no boxes.",
+      "One authored motion beat (the turning leaf); every other transition is a short state fade."
+    ],
+    "rules": [
+      {
+        "name": "The Four-Stamp Rule",
+        "body": "Violet, ochre, and slate never appear as fills behind prose; they exist only as the ink of a verdict stamp (and its matching tint < 7% alpha), focus ring, or validator accent. If a colour is not a verdict, it is kelp or ink.",
+        "section": "colors"
+      },
+      {
+        "name": "The Page-Scale Rule",
+        "body": "All interior type is sized in --sp, which equals 1% of the spread's inline width. Every page therefore scales as one proportional object on desktop; phone layouts swap to fixed pixel sizes so body text never drops below ~15.8 px.",
+        "section": "typography"
+      },
+      {
+        "name": "The Paper-Is-Flat Rule",
+        "body": "Inside a page, nothing floats. No drop shadows, no cards, no rounded panels; hierarchy comes from type scale, hairlines, and small caps alone.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep every correction inside the prose flow as a fact-check note at the foot of the page — the correction is part of the reading, not a tooltip or toast.",
+      "Do size interior type, spacing, padding and plate heights from --sp (1% of spread width) on desktop, and switch to fixed readable sizes at ≤ 960 px.",
+      "Do use the four verdict colours strictly for verdicts (and focus/validator accents); keep everything else kelp, ink, or paper.",
+      "Do separate structure with 1 px hairlines and whitespace; let Bodoni headlines and small-caps labels carry hierarchy.",
+      "Do keep body contrast at or above 4.5:1 — including dark-surface kbd chips on the HUD/dialog — and preserve the visible ochre :focus-visible ring on every control.",
+      "Do make the no-JavaScript state the full scroll-mode book, and keep all assets local and relative so file:// works.",
+      "Do keep the single turn-leaf motion moment on desktop forward turns; everything else is a short opacity/slide fade, and all motion collapses under prefers-reduced-motion."
+    ],
+    "donts": [
+      "Don't use gradient-filled text, glassmorphism cards, neumorphic tiles, or emoji as icon systems.",
+      "Don't add floating widgets, share rails, newsletter modals, or anything that overlays the reading surface.",
+      "Don't box review notes or ledger rows in filled cards — hairlines and white space only.",
+      "Don't use violet, ochre-bright, or slate as general-purpose UI accents; they are verdicts, not decoration.",
+      "Don't reduce tracking below −0.04em on display type or set body text below 12 px on desktop (15.8 px on phone).",
+      "Don't put text over photography without the dark bottom scrim, and never place the credit without its licence/attribution.",
+      "Don't use radial-gradient halos on dark surfaces or reuse paper kbd chips on dark chrome; use flat/diagonal linear gradients and the dark-surface chip styling."
+    ]
+  }
+}
